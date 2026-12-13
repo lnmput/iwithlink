@@ -49,8 +49,8 @@ export default function Home() {
       {/* Footer */}
       <footer className="mt-10">
         <nav className="flex justify-center space-x-6">
-          <a href="/privacy-policy" className="text-sm leading-6 text-gray-600 hover:text-gray-900">Privacy Policy</a>
-          <a href="/terms-of-use" className="text-sm leading-6 text-gray-600 hover:text-gray-900">Terms of Use</a>
+          <a href="/privacy-policy/" className="text-sm leading-6 text-gray-600 hover:text-gray-900">Privacy Policy</a>
+          <a href="/terms-of-use/" className="text-sm leading-6 text-gray-600 hover:text-gray-900">Terms of Use</a>
         </nav>
       </footer>
     </main>

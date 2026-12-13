@@ -15,7 +15,7 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   icons: {
-    icon: 'favicon.ico',
+    icon: '/favicon.ico',
   },
       title: "BookmarkCat",
   description: "",
